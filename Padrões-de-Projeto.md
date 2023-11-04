@@ -1,4 +1,4 @@
-Para construção desse sistema foram usadas 5 padrões de projeto:
+Para construção desse sistema foram usados 5 padrões de projeto:
 * Singleton
 * Template
 * Adapter (Wrapper)
