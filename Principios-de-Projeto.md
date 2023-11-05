@@ -1,3 +1,8 @@
+Podemos observar nesse projeto a utilização de alguns princípios de projeto, dentre eles estão:
+* Responsabilidade Única
+* Inversão de Depedência
+* Princípio de Demeter
+
 ## Responsabilidade Única
 Podemos observar que o projeto como um todo usa o princípio Responsabilidade Única, fazendo com que as classes tenham uma única responsabilidade ou função bem definida, nesse projeto temos por exemplo as classes no pacote model (como Livro, Usuario, Emprestimo). Cada uma dessas classes é responsável por representar um único conceito no domínio do problema. Por exemplo, a classe Livro é responsável por manter informações específicas de um livro, como título, autor e ISBN. Isso significa que qualquer mudança nas regras ou comportamentos relacionados a um livro será feita nas classes Livro e não em outras partes do código. Além disso, cada classe de relatório também segue o princípio Responsabilidade Única. A classe base RelatorioTemplate fornece a estrutura comum para a geração de relatórios, como cabeçalho e rodapé. As classes derivadas, como RelatorioLivros e RelatorioEmprestimos, são responsáveis por fornecer conteúdo específico para seus respectivos relatórios. Isso mantém a responsabilidade de geração de relatórios separada da lógica de conteúdo do relatório.
 ```java
