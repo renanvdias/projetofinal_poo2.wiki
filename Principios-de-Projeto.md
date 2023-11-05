@@ -55,7 +55,7 @@ public class AdaptadorLivroOnline implements LivroOnlineAdapter {
     }
 }
 ```
-## Principio de Demeter
+## Princípio de Demeter
 Nesse projeto, um dos exemplos onde está sendo proporcionado um baixo acoplamento entre os objeto é na clase **BibliotecaManager**, nos métodos adicionarLivro, removerLivro, adicionarEmprestimo, removerEmprestimo, adicionarUsuario e removerUsuario, o princípio de Demeter é seguido, visto que o objeto BibliotecaManager está apenas interagindo com seus objetos vizinhos imediatos, que são as listas livros, emprestimos e usuarios.
 ```java
 public class BibliotecaManager {
