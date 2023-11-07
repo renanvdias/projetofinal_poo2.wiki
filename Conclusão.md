@@ -1,4 +1,4 @@
-Durante o desenvolvimento deste projeto, várias lições importantes foram aprendidas em termos de boas práticas de engenharia de software, dentre elas podemos citar:
+Durante o desenvolvimento deste projeto, várias lições importantes foram aprendidas em termos de boas práticas de desenvolvimento de software, dentre elas podemos citar:
 * A utilização de padrões de projeto como Singleton, Abstract Factory, Observer e Template trouxe soluções eficazes para problemas comuns e a descoberta de um novo jeito mais prático e eficaz de desenvolver código.
 * Pude notar que os princípios de projeto, como Responsabilidade Única e Inversão de Depedências ajudam na criação de um sistema mais organizado, fácil de entender e modificar.
 
