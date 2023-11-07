@@ -6,6 +6,32 @@ Podemos observar nesse projeto a utilização de alguns princípios de projeto, 
 ## Responsabilidade Única
 Podemos observar que o projeto como um todo usa o princípio Responsabilidade Única, fazendo com que as classes tenham uma única responsabilidade ou função bem definida, nesse projeto temos por exemplo as classes no pacote model (como Livro, Usuario, Emprestimo). Cada uma dessas classes é responsável por representar um único conceito no domínio do problema. Por exemplo, a classe Livro é responsável por manter informações específicas de um livro, como título, autor e ISBN. Isso significa que qualquer mudança nas regras ou comportamentos relacionados a um livro será feita nas classes Livro e não em outras partes do código. Além disso, cada classe de relatório também segue o princípio Responsabilidade Única. A classe base RelatorioTemplate fornece a estrutura comum para a geração de relatórios, como cabeçalho e rodapé. As classes derivadas, como RelatorioLivros e RelatorioEmprestimos, são responsáveis por fornecer conteúdo específico para seus respectivos relatórios. Isso mantém a responsabilidade de geração de relatórios separada da lógica de conteúdo do relatório.
 ```java
+public class Livro {
+    private String id;
+    private String titulo;
+    private String autor;
+
+    public Livro(String id, String titulo, String autor) {
+        this.id = id;
+        this.titulo = titulo;
+        this.autor = autor;
+    }
+
+    // Getters e Setters
+    public String getId() {
+        return id;
+    }
+
+    public String getTitulo() {
+        return titulo;
+    }
+
+    public String getAutor() {
+        return autor;
+    }
+}
+```
+```java
 public class RelatorioEmprestimos extends RelatorioTemplate {
     BibliotecaManager bibliotecaManager = BibliotecaManager.getInstance();
     List<Emprestimo> emprestimos = bibliotecaManager.getEmprestimos();
