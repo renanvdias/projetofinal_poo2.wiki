@@ -35,7 +35,9 @@ public class RelatorioEmprestimos extends RelatorioTemplate {
 }
 ```
 ## Inversão de Dependências
-Nesse projeto, um dos exemplos onde os módulos de alto nível não dependem dos módulos de baixo nível é na classe **AdaptadorLivroOnline**, a dependência **GoogleBooksService** é injetada no construtor dessa classe, o que significa que a classe depende de uma abstração (ou interface) LivroOnlineAdapter, e não de detalhes concretos, sendo uma aplicação do princípio de Inversão de Dependência. A classe **AdaptadorLivroOnline** não está diretamente acoplada a essa implementação concreta, o que torna o código mais flexível e permite substituir **GoogleBooksService** por outra implementação que cumpra a mesma interface (se existir) sem alterar o código de **AdaptadorLivroOnline**.
+## Princípio da Inversão de Dependências
+Nesse projeto, um exemplo notável da aplicação do princípio da Inversão de Dependências ocorre na classe **AdaptadorLivroOnline**, onde a dependência **GoogleBooksService **é injetada no construtor dessa classe. Isso significa que a classe depende de uma abstração (ou interface) **LivroOnlineAdapter** em vez de detalhes concretos, seguindo o princípio da Inversão de Dependências.
+A classe **AdaptadorLivroOnline** não está diretamente acoplada a essa implementação concreta, tornando o código mais flexível e permitindo substituir **GoogleBooksService** por outra implementação que cumpra a mesma interface, se existir, sem a necessidade de alterar o código da classe **AdaptadorLivroOnline.**
 ```java
 public class AdaptadorLivroOnline implements LivroOnlineAdapter {
     private GoogleBooksService googleBooksService;
