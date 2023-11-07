@@ -1,6 +1,6 @@
 Podemos observar nesse projeto a utilização de alguns princípios de projeto, dentre eles estão:
 * Responsabilidade Única
-* Inversão de Depedência
+* Inversão de Dependência
 * Princípio de Demeter
 
 ## Responsabilidade Única
